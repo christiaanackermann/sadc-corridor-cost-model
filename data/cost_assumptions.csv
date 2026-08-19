@@ -1,0 +1,14 @@
+parameter,value,unit,note
+fuel_price_per_litre,24.10,ZAR/l,diesel 50ppm wholesale gate price - REPLACE with sourced figure
+fuel_burn_litres_per_100km,38.0,l/100km,fully laden 34t interlink on tar
+maintenance_cost_per_km,3.85,ZAR/km,tyres + servicing + parts provision
+driver_cost_per_hour,78.00,ZAR/h,crew of one incl. subsistence and statutory contributions
+vehicle_fixed_cost_per_day,2450.00,ZAR/day,finance + insurance + licensing + overhead recovery
+clearing_fee_per_border,1850.00,ZAR/post,customs broker and gate fees per crossing
+demurrage_free_hours,8.0,h,free time per border before detention is charged
+demurrage_cost_per_hour,145.00,ZAR/h,detention charged against the operator after free time
+driving_hours_per_day,9.0,h/day,statutory driving limit before mandatory rest
+rest_hours_per_break,9.0,h,mandatory continuous rest period
+payload_tonnes,28.0,t,billable payload for a fully laden interlink
+cargo_value_per_tonne,42000.00,ZAR/t,representative mixed manufactured goods
+inventory_carrying_rate,0.18,fraction/yr,annual cost of capital tied up in goods in transit

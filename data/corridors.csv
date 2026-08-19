@@ -1,0 +1,10 @@
+corridor,origin,destination,distance_km,border_posts,border_dwell_hours,avg_speed_kph,toll_cost_per_km,road_roughness_factor
+North-South,Johannesburg ZA,Harare ZW,580,1,22.0,52,0.42,1.05
+North-South,Johannesburg ZA,Lusaka ZM,1580,2,30.0,50,0.31,1.10
+North-South,Durban ZA,Lubumbashi CD,2650,3,46.0,45,0.28,1.20
+Trans-Kalahari,Johannesburg ZA,Walvis Bay NA,1900,2,6.0,62,0.15,1.00
+Trans-Kalahari,Cape Town ZA,Gaborone BW,1490,1,5.0,60,0.22,1.00
+Maputo,Johannesburg ZA,Maputo MZ,570,1,8.0,55,0.48,1.05
+Beira,Harare ZW,Beira MZ,600,1,14.0,48,0.10,1.15
+Trans-Cunene,Cape Town ZA,Windhoek NA,1490,1,4.0,63,0.18,1.00
+Trans-Caprivi,Walvis Bay NA,Lusaka ZM,2100,2,12.0,58,0.08,1.05
