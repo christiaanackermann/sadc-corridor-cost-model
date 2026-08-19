@@ -102,4 +102,4 @@ Planned next:
 
 ---
 
-Christiaan Ackermann — BCom International Supply Chain Management (IMM Graduate School)
+Christiaan Ackermann — BCom International Supply Chain Management
